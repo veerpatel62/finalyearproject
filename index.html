@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Final Year Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border: 1px solid #ccc;
+        }
+
+        input, button {
+            width: 100%;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            padding: 5px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        .output {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h3>Calculator</h3>
+
+    <label>Number1:</label>
+    <input type="text" id="num1">
+
+    <label>Number2:</label>
+    <input type="text" id="num2">
+
+    <button onclick="printTogether()">send</button>
+
+    <div class="output">
+        Output:
+        <div id="result"></div>
+    </div>
+</div>
+
+<script>
+    function printTogether() {
+        let a = document.getElementById("num1").value;
+        let b = document.getElementById("num2").value;
+
+        document.getElementById("result").innerText = a + b;
+    }
+</script>
+
+</body>
+</html>
